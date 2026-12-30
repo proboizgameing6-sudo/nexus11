@@ -42,6 +42,7 @@ import java.net.URI;
 public class MainActivity extends Activity {
     private static final String PREFS_NAME = "nexus11_prefs";
     private static final String KEY_SERVER_URL = "server_url";
+    private static final String DEFAULT_SERVER_URL = "https://nexus11-six.vercel.app";
     private static final String ACTION_CHANGE_SERVER = "com.nexus11.app.CHANGE_SERVER";
 
     private static final int REQ_FILE_CHOOSER = 1001;
@@ -88,7 +89,10 @@ public class MainActivity extends Activity {
         setContentView(rootLayout);
 
         SharedPreferences prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
-        configuredUrl = prefs.getString(KEY_SERVER_URL, "");
+        configuredUrl = prefs.getString(KEY_SERVER_URL, DEFAULT_SERVER_URL);
+        if (configuredUrl == null || configuredUrl.trim().isEmpty()) {
+            configuredUrl = DEFAULT_SERVER_URL;
+        }
         configuredOrigin = extractOrigin(configuredUrl);
 
         if (isChangeServerIntent(getIntent()) || configuredUrl.isEmpty() || configuredOrigin.isEmpty()) {
