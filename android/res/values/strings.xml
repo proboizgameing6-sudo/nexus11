@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXUS 11</string>
+    <string name="shortcut_server_short">Server URL</string>
+    <string name="shortcut_server_long">Change NEXUS 11 Server URL</string>
+</resources>

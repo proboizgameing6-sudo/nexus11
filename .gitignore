@@ -5,3 +5,7 @@ node_modules/
 !.env.example
 public/monaco/
 *.tsbuildinfo
+android/build/
+*.apk
+*.apk.idsig
+

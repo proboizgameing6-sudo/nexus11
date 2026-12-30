@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="change_server"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_server_short"
+        android:shortcutLongLabel="@string/shortcut_server_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="com.nexus11.app.CHANGE_SERVER"
+            android:targetPackage="com.nexus11.app"
+            android:targetClass="com.nexus11.app.MainActivity" />
+    </shortcut>
+</shortcuts>
